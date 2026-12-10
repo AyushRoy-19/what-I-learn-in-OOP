@@ -56,4 +56,10 @@ class elec {
                 + ConnectionType + "\t" + amount);
     }
 
+    public static void main(String args[]) {
+        elec ob = new elec();
+        ob.getData();
+        ob.display();
+    }
+
 }
