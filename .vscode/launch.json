@@ -3,6 +3,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "palindrome",
+      "request": "launch",
+      "mainClass": "palindrome",
+      "projectName": "OOP lab_14ef65f9"
+    },
+    {
+      "type": "java",
       "name": "StringDemo",
       "request": "launch",
       "mainClass": "StringDemo",
