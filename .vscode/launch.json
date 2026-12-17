@@ -3,6 +3,34 @@
   "configurations": [
     {
       "type": "java",
+      "name": "throwable",
+      "request": "launch",
+      "mainClass": "throwable",
+      "projectName": "OOP lab_14ef65f9"
+    },
+    {
+      "type": "java",
+      "name": "builtinexp",
+      "request": "launch",
+      "mainClass": "builtinexp",
+      "projectName": "OOP lab_14ef65f9"
+    },
+    {
+      "type": "java",
+      "name": "exception",
+      "request": "launch",
+      "mainClass": "exception",
+      "projectName": "OOP lab_14ef65f9"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "Main",
+      "projectName": "OOP lab_14ef65f9"
+    },
+    {
+      "type": "java",
       "name": "palindrome",
       "request": "launch",
       "mainClass": "palindrome",
