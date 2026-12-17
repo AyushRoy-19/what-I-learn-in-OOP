@@ -2,6 +2,27 @@
   "version": "0.2.0",
   "configurations": [
     {
+      "type": "java",
+      "name": "StringDemo",
+      "request": "launch",
+      "mainClass": "StringDemo",
+      "projectName": "OOP lab_14ef65f9"
+    },
+    {
+      "type": "java",
+      "name": "modelarea",
+      "request": "launch",
+      "mainClass": "modelarea",
+      "projectName": "OOP lab_14ef65f9"
+    },
+    {
+      "type": "java",
+      "name": "bankac",
+      "request": "launch",
+      "mainClass": "bankac",
+      "projectName": "OOP lab_14ef65f9"
+    },
+    {
       "name": "C/C++ Runner: Debug Session",
       "type": "cppdbg",
       "request": "launch",
